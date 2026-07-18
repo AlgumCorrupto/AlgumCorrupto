@@ -1,6 +1,6 @@
 ---
 title: .STM Tools
-download: https://gist.github.com/AlgumCorrupto/afddc6b41fd8b13523236eb54f03f595 
+download: https://github.com/AlgumCorrupto/stmatool/tags
 authors: Me, VGMStream contributors
 description: Tool for working with .stm files in the PS2 version
 ---
